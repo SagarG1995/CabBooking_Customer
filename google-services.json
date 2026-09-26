@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "189109013742",
+    "project_id": "cabpricedriver",
+    "storage_bucket": "cabpricedriver.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:189109013742:android:658af8f0bb2dde7d8b77ff",
+        "android_client_info": {
+          "package_name": "com.desun.cabpricedriver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "189109013742-dm8ae7e4ahim0knnjtj12sl6dvaninei.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqfPTbDuOXJomIahAWm3lFzXMJbvAFxPA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "189109013742-dm8ae7e4ahim0knnjtj12sl6dvaninei.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:189109013742:android:51f68ef971d50a248b77ff",
+        "android_client_info": {
+          "package_name": "com.desun.yourpricecab"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "189109013742-dm8ae7e4ahim0knnjtj12sl6dvaninei.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAqfPTbDuOXJomIahAWm3lFzXMJbvAFxPA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "189109013742-dm8ae7e4ahim0knnjtj12sl6dvaninei.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
